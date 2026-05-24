@@ -8,5 +8,6 @@ here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 ## Heading 2
+![An image](
 ### Heading 3
 Welcome to the Software-Documentation wiki!
